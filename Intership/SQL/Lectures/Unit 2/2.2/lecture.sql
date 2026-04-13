@@ -1,0 +1,6 @@
+SET IDENTITY_INSERT Employees ON;
+SET IDENTITY_INSERT Employees OFF;
+
+
+ALTER TABLE Employees
+ADD Salary DECIAL(18,2);
